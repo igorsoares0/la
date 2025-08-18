@@ -36,7 +36,7 @@ document.addEventListener('DOMContentLoaded', function() {
 
     // Contact button email
     contactButton.addEventListener('click', function() {
-        window.open('mailto:contact@temply.com?subject=Interest in Shopify Apps', '_blank');
+        window.open('mailto:contact@temply.pro?subject=Interest in Shopify Apps', '_blank');
     });
 
     // Intersection Observer for animations
